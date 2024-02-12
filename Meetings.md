@@ -9,3 +9,6 @@
 # Meeting 3- 02/05/2024- Start: 15:30, End: 17:20: 
 
 1. Discussed and determined the name of the website. Discussed what programming language we should use. Determined that we will use c++ and Java script. 
+
+# Meeting 4- 02/12/2024- Start: 15:30, End: 17:20:
+1. Created Trello Dashboard and delegated tasks for the upcoming Sprint 2.
