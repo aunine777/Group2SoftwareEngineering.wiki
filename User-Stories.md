@@ -117,3 +117,52 @@
    * Then I should see a list of orders that include my listed books, with details such as order date, and buyer's information.
 
 
+# As a consumer, I should be able to rate and review books I have purchased.
+**Details**: Consumers should be able to leave ratings and reviews for books they have bought, providing feedback for other potential buyers.
+## Acceptance Criteria:
+1. Access Review Section:
+   * Given that I have purchased a book,
+   * When I navigate to the book's detail page or my order history,
+   * Then I should see option to write a review and rate the book.
+
+2. Submit Review:
+   * Given that I am writing a review,
+   * When I enter my rating and review text and submit it,
+   * Then my review should be saved and displayed on the book's detail page for other users to see
+
+# As a seller, I should be able to respond to reviews on my book listings.
+**Details**: Sellers should have the ability to respond to  reviews left by consumers on their book listings to engage with their audience and address any concerns
+## Acceptance Criteria:
+1. View Reviews:
+   * Given that I am logged in as a seller,
+   * When I navigate to my book listings,
+   * Then I should see reviews left by consumers along with their ratings.
+2. Respond to Reviews:
+   * Given that I am viewing a review on one of my book listings,
+   * When I click on the "Respond" button and submit my response,
+   * Then my response should be displayed alongside the consumer's review
+
+# As a user, I should be able to create and manage a wishlist of books.
+**Details**: Users should be able to add books to a wishlist for future reference or purchase and manage this list as needed
+## Acceptance Criteria:
+1. Add to Wishlist:
+   * Given that I am viewing a book's details ,
+   * When I navigate to "Wishlist" button,
+   * Then I should see a list of books I have added, with options to remove them or add them to my cart
+2. View Wishlist:
+   * Given that I have added books to my wishlist,
+   * When I navigate to the "Wishlist" section in my account,
+   * Then I should see a list of books I have added, with options to remove them or add them to my cart
+
+# As a consumer, I should be able to filter and sort books based on various criteria
+**Details**: Consumers should be able to filter books based on categories, price, author, and other criteria as well as sort them according to relevance, popularity, price, etc.
+## Acceptance Criteria:
+1. Filter Books:
+   * Given that I am browsing or searching for books,
+   * When I apply filter such as category, price range, or author,
+   * then I should see a list of books that match the selected criteria.
+
+2. Sort Books:
+   * Given that I have a list of books,
+   * When I select a sorting option
+   * Then the list of books should be reordered according to the selected sorting criteria
