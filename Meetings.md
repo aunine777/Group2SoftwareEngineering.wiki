@@ -13,5 +13,5 @@
 ## Meeting 4- 02/12/2024- Start: 15:30, End: 17:20:
 1. Created Trello Dashboard and delegated tasks for the upcoming Sprint 2.
 
-# Meeting 5- 02/19/2024- Start: 15:30, End: 17:20
+## Meeting 5- 02/19/2024- Start: 15:30, End: 17:20
 1. Finishing diagrams such as UML Class diagrams and corresponding user wiki stories. Started architectural diagram as a group.
