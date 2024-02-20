@@ -53,5 +53,67 @@
    * When I click on the "Delete" or "Remove" button for a specific book,
    * Then the book should be removed from my listings, and I should receive a confirmation message.
 
+# As an admin, I should be able to manage user accounts and book listings:
+**Details**: The admin should have the ability to view, edit, and delete user accounts and book listings.
+## Acceptance Criteria:
+1. View User Accounts:
+   * Given that I am logged in as an admin,
+   * When I navigate to the "User Management" section,
+   * Then I should list a  list of all user accounts with options to view, edit, or delete each account.
+
+2. Manage Book Listings:
+  * Given that I am logged in as an admin,
+  * When I navigate to the "Book Management" section,
+  * Then I should see a list of all user book listings with options to edit or delete each listing
+
+# As a user(consumer/seller), I should be to create an account and log in
+**Details**: Both consumers and sellers should be able to register for an account with the bookstore and log in to access personalized features.
+## Acceptance Criteria:
+1. Registration Form:
+   * Given that I am on the registration page,
+   * When I provide valid information in all required fields(such as username, email, and password),
+   * Then I should be able to submit the registration form successfully,
+   * And I should receive a confirmation message indicating my account has been created.
+
+2. Login Process:
+   * Given that I have an account,
+   * When I enter my username and password on the login page,
+   * Then I should be logged into my account successfully,
+   * And redirected to the homepage or dashboard.
+
+# As a user(consumer/seller), I should be able to manage my account settings.
+**Details**: Users should be able to update their profile information, change their password, and manage other account settings.
+## Acceptance Criteria:
+1. Access Account Settings:
+   * Given that I am logged into my account,
+   * When I navigate to my account settings or profile page,
+   * Then I should be see options to update my profile information and change my password
+
+2. Update Profile Information:
+   * Given that I am in the account settings section,
+   * When I update fields such as my name, email, or address and save the changes,
+   * Then my profile information should be updated successfully
+
+3. Change Password:
+   * Given that I am in the account settings sections,
+   * When I enter my current password, a new password, and confirm the new password,
+   * Then my password should be changed successfully
+   * And I should receive a confirmation message
+
+# As a user(consumer), I should be able to view my order history
+**Details**: Consumers should be able to view a list of their past orders.
+## Acceptance Criteria:
+1. View Order History:
+   * Given that I am logged into my account,
+   * When I navigate to "Order History" or "My Orders" section,
+   * Then I should see a list of my past orders with details such as order date, items ordered, total amount, and order status.
+
+# As a seller, I should be able to view and manage orders related to my books.
+**Details**:
+## Acceptance Criteria:
+1. View Orders:
+   * Given that I am logged in as a seller,
+   * When I navigate to the "Orders" section,
+   * Then I should see a list of orders that include my listed books, with details such as order date, and buyer's information.
 
 
