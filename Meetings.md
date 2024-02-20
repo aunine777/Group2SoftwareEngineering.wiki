@@ -1,16 +1,16 @@
-# Meeting 1- 01/29/2024- Start: 15:30, End: 17:20
+## Meeting 1- 01/29/2024- Start: 15:30, End: 17:20
 
 1. Discussed the general layout of the project. Created the GitHub repo, joined a iMessage group, and filled out the readme file on canvas.
 
-# Meeting 2- 01/31/2024- Start: 16:00, End: 18:00: 
+## Meeting 2- 01/31/2024- Start: 16:00, End: 18:00: 
 
 1. We discussed what sections we would do on the SRS document. We agreed that Dorwin would do section 1, Jacob would do section 2, Evan would do section 3, Ken would do section 4 and Aunine would do section 5. 
 
-# Meeting 3- 02/05/2024- Start: 15:30, End: 17:20: 
+## Meeting 3- 02/05/2024- Start: 15:30, End: 17:20: 
 
 1. Discussed and determined the name of the website. Discussed what programming language we should use. Determined that we will use c++ and Java script. 
 
-# Meeting 4- 02/12/2024- Start: 15:30, End: 17:20:
+## Meeting 4- 02/12/2024- Start: 15:30, End: 17:20:
 1. Created Trello Dashboard and delegated tasks for the upcoming Sprint 2.
 
 # Meeting 5- 02/19/2024- Start: 15:30, End: 17:20
