@@ -11,10 +11,47 @@
    * When I enter a title, author, or keyword in the search bar and submit the search,
    * Then I should see a list of books that match the search criteria
 
-# As. a consumer, I should be able to add books to my cart
+# As a consumer, I should be able to add books to my cart
 **Details**: The consumer should be add books to their shopping cart for later purchase
 ## Acceptance Criteria
 1. Add to Cart:
    * Given that I am viewing a book's details,
    * When I click on the "Add to Cart" button,
    * Then the book should be added to my shopping cart, and I should see an updated item count in the cart icon
+
+# As a consumer, I should be able to remove books from my cart
+**Details**: The consumer should be able to remove books from their shopping cart if they change their mind
+## Acceptance Criteria
+1. Remove from Cart:
+   * Given that I am viewing my shopping cart,
+   * When I click "Remove" or "Delete" button next to a book,
+   * Then the book should be removed from my cart, and the total price should be updated
+
+# As a consumer, I should be able to checkout and complete my purchase
+**Details**: The consumer should be able to proceed to checkout, enter their payment and shipping information, and complete the purchase.
+## Acceptance Criteria:
+1. Checkout Process:
+   * Given that I have books in my shopping cart,
+   * When I click on the "Checkout" button,
+   * Then I should be guided through a checkout process where I can enter shipping and payment information
+
+#As a seller, I should be able to mange my book listings
+**Details**: The seller should be able to add, edit, and remove books from their listings
+## Acceptance Criteria:
+1. Add New Book:
+   * Given that I am logged in as a seller,
+   * When I navigate to the "Manage Listings" section and click on "Add New Book",
+   * Then I should be able to enter details for the new book(title, author, price, etc.)  and submit it for listing
+
+2. Edit Book Listing:
+   * Given that I am viewing my book listings,
+   * When I click the "Edit" button for a specific book,
+   * Then I should be able to modify the book's details and save the changes.
+
+3. Remove Book Listing:
+   * Given that I am viewing my book listings,
+   * When I click on the "Delete" or "Remove" button for a specific book,
+   * Then the book should be removed from my listings, and I should receive a confirmation message.
+
+
+
