@@ -15,3 +15,7 @@
 
 ## Meeting 5- 02/19/2024- Start: 15:30, End: 17:20
 1. Finishing diagrams such as UML Class diagrams and corresponding user wiki stories. Started architectural diagram as a group.
+
+## Meeting 6- 02/26/2024- Start: 15:30, End: 17:20
+1. Backend members were assigned a class to fill out the implementation. Backend members also created a database using sqlite.
+2. Frontend members began preparing the layout for the website
