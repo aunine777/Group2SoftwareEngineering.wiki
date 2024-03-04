@@ -19,3 +19,9 @@
 ## Meeting 6- 02/26/2024- Start: 15:30, End: 17:20
 1. Backend members were assigned a class to fill out the implementation. Backend members also created a database using sqlite.
 2. Frontend members began preparing the layout for the website
+
+## Meeting 7 - 03/03/2024 - Start: 15:00, End: 16:00
+1. Filled out checkpoint 1 for sprint 3.
+
+## Meeting 8 - 03/04/2024 - Start: 15:30, End: 17:20
+1. Determined what resources we would use to build the front end of the website.  
