@@ -24,4 +24,13 @@
 1. Filled out checkpoint 1 for sprint 3.
 
 ## Meeting 8 - 03/04/2024 - Start: 15:30, End: 17:20
-1. Determined what resources we would use to build the front end of the website.  
+1. Determined what resources we would use to build the front end of the website.
+  
+## Meeting 9- 03/18/2024 - Start: 15:00, End: 17:20
+1. Delegated tasks for documents and testing.
+2. Filled out checkpoint 2 for sprint 3.
+
+## Meeting 10- 03/25/2024 - Start: 15:30, End: 17:20
+1. Finished connections between front end and back end.
+2. Added payment methods using Paypal source code
+3. Continued to work on testing and documenting.
