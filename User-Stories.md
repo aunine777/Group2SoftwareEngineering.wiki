@@ -142,17 +142,6 @@
    * When I click on the "Respond" button and submit my response,
    * Then my response should be displayed alongside the consumer's review
 
-# As a user, I should be able to create and manage a wishlist of books.
-**Details**: Users should be able to add books to a wishlist for future reference or purchase and manage this list as needed
-## Acceptance Criteria:
-1. Add to Wishlist:
-   * Given that I am viewing a book's details ,
-   * When I navigate to "Wishlist" button,
-   * Then I should see a list of books I have added, with options to remove them or add them to my cart
-2. View Wishlist:
-   * Given that I have added books to my wishlist,
-   * When I navigate to the "Wishlist" section in my account,
-   * Then I should see a list of books I have added, with options to remove them or add them to my cart
 
 # As a consumer, I should be able to filter and sort books based on various criteria
 **Details**: Consumers should be able to filter books based on categories, price, author, and other criteria as well as sort them according to relevance, popularity, price, etc.
