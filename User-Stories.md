@@ -11,6 +11,11 @@
    * When I enter a title, author, or keyword in the search bar and submit the search,
    * Then I should see a list of books that match the search criteria
 
+3. View Inventory
+   *Given that I am on the bookstore's inventory page,
+   *When I add a book to cart, it should add it to the cart
+   *When I click the "view" button on the books, I should be able to see the books description.
+
 # As a consumer, I should be able to add books to my cart
 **Details**: The consumer should be add books to their shopping cart for later purchase
 ## Acceptance Criteria
@@ -34,6 +39,7 @@
    * Given that I have books in my shopping cart,
    * When I click on the "Checkout" button,
    * Then I should be guided through a checkout process where I can enter shipping and payment information
+
 
 #As a seller, I should be able to mange my book listings
 **Details**: The seller should be able to add, edit, and remove books from their listings
