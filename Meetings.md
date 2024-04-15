@@ -33,8 +33,11 @@
 ## Meeting 10- 03/25/2024 - Start: 15:30, End: 17:20
 1. Finished connections between front end and back end.
 2. Added payment methods using Paypal source code
-3. Continued to work on testing and documenting.
+3. Continue to work on testing and documenting.
 
 ## Meeting 11- 04/08/2024 - Start: 15:30, End: 17:20
 1. Reviewed features from sprint 3 that needed updating
-2. Prepared material for spring 4 and presentation
+2. Prepared material for sprint 4 and presentation
+
+## Meeting 12- 04/15/2024 - Start: 15:30, End: 17:20
+1. Prepared material for sprint 4 and presentation
