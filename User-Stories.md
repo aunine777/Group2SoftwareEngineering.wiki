@@ -137,6 +137,16 @@
    * When I enter my rating and review text and submit it,
    * Then my review should be saved and displayed on the book's detail page for other users to see
 
+# As a seller, I should be notified when my book is bought
+**Details**: Sellers should be able to see notifications when their book is bought
+## Acceptance Criteria:
+1. View Notifications
+   * Given that I am logged in as a seller,
+   * When I navigate to seller dashboard,
+   * Then I should see what book was bought
+2. Clear notifications:
+   * Given that I'm on the seller dashboard, I should be able to click on the "clear button"
+
 # As a seller, I should be able to respond to reviews on my book listings.
 **Details**: Sellers should have the ability to respond to  reviews left by consumers on their book listings to engage with their audience and address any concerns
 ## Acceptance Criteria:
