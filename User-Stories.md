@@ -88,6 +88,13 @@
    * Then I should be logged into my account successfully,
    * And redirected to the homepage or dashboard.
 
+# As a user(consumer/seller/admin), I should be able to logout
+**Details**: Users should be able to logout once logged in.
+1. Acceptance Criteria:
+   * Given that I am logged into my account,
+   * I should be able to click to the "logout" button
+   * Then I should be redirected to the homepage.
+
 # As a user(consumer/seller), I should be able to manage my account settings.
 **Details**: Users should be able to update their profile information, change their password, and manage other account settings.
 ## Acceptance Criteria:
