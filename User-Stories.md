@@ -80,6 +80,7 @@
    * When I provide valid information in all required fields(such as username, email, and password),
    * Then I should be able to submit the registration form successfully,
    * And I should receive a confirmation message indicating my account has been created.
+   * Upon registering I should be redirected to the login page.
 
 2. Login Process:
    * Given that I have an account,
