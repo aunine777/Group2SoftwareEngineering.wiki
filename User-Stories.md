@@ -137,7 +137,7 @@
    * When I enter my rating and review text and submit it,
    * Then my review should be saved and displayed on the book's detail page for other users to see
 
-# As a seller, I should be able to add books
+# As a seller, I should be able to add/remove books
 **Details**: Sellers should be able to add/remove books to website
 ## Acceptance Criteria:
 1. * Given that I am logged in as a seller,
